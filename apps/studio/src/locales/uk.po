@@ -102,6 +102,11 @@ msgstr "(шаблон)"
 msgid "(this section)"
 msgstr "(ця секція)"
 
+#. placeholder {0}: section.renderingVersionBefore
+#. placeholder {1}: section.renderingVersionAfter
+msgid "(version {0} → {1})"
+msgstr "(версія {0} → {1})"
+
 msgid "(your pick)"
 msgstr "(ваш вибір)"
 
@@ -1557,6 +1562,9 @@ msgstr "Оцінювання доступності"
 msgid "Accessibility assessment configuration"
 msgstr "Налаштування оцінювання доступності"
 
+msgid "Accessibility check"
+msgstr "Перевірка доступності"
+
 msgid "Accessibility check failed for this page"
 msgstr "Не вдалося перевірити доступність цієї сторінки"
 
@@ -2593,6 +2601,9 @@ msgstr "Озвучення (найбільше впливає на розмір 
 msgid "Audio Player"
 msgstr "Аудіопрогравач"
 
+msgid "Audit every screen against its PDF page and the validation results, then fix what is found."
+msgstr "Оглядає кожен екран за його сторінкою PDF і результатами перевірки, а потім виправляє знайдене."
+
 msgid "Authenticated"
 msgstr "Автентифіковано"
 
@@ -2832,6 +2843,12 @@ msgstr "Ідентифікатор пропуску"
 
 msgid "Blocked"
 msgstr "Заблоковано"
+
+msgid "Blocker"
+msgstr "Блокер"
+
+msgid "Blockers"
+msgstr "Блокери"
 
 msgid "Body"
 msgstr "Основний текст"
@@ -3828,6 +3845,9 @@ msgstr "Підключіть постачальника ШІ, щоб запус�
 msgid "Connect an AI provider to run extraction."
 msgstr "Підключіть постачальника ШІ, щоб запустити видобування."
 
+msgid "Connect an AI provider to run Review and Fix."
+msgstr "Підключіть постачальника ШІ, щоб запустити «Огляд та виправлення»."
+
 msgid "Connect an AI provider to run sectioning."
 msgstr "Підключіть постачальника ШІ, щоб запустити поділ на секції."
 
@@ -4659,6 +4679,9 @@ msgstr "Описи, що озвучуються для зображень."
 
 msgid "Deselect all"
 msgstr "Скасувати вибір"
+
+msgid "Design"
+msgstr "Дизайн"
 
 msgid "Desktop"
 msgstr "Комп'ютер"
@@ -5778,6 +5801,9 @@ msgstr "Фільтр файлів промптів..."
 msgid "Filter quizzes…"
 msgstr "Фільтр тестів…"
 
+msgid "Filter sections"
+msgstr "Фільтрувати розділи"
+
 msgid "Filter types"
 msgstr "Фільтр типів"
 
@@ -5841,11 +5867,20 @@ msgstr "За розміром панелі · показано {display}% від
 msgid "Fix"
 msgstr "Виправити"
 
+msgid "Fix applied:"
+msgstr "Застосоване виправлення:"
+
 msgid "Fix in Quizzes"
 msgstr "Виправити в тестах"
 
 msgid "Fix in Storyboard"
 msgstr "Виправити в розкадруванні"
+
+msgid "Fix rejected"
+msgstr "Виправлення відхилено"
+
+msgid "Fixed"
+msgstr "Виправлено"
 
 msgid "Fixed layout"
 msgstr "Фіксований макет"
@@ -5864,6 +5899,9 @@ msgstr "Фіксований шаблонний макет у дві колон�
 
 msgid "Fixed-layout books use the original page images as backgrounds with positioned text extracted from the PDF. Activities detection, figure extraction, and image cropping or segmentation don't apply to this layout."
 msgstr "Книги з фіксованим макетом використовують оригінальні зображення сторінок як тло, а поверх розміщують текст, видобутий із PDF. Виявлення завдань, видобування рисунків, обрізання та сегментація зображень до цього макета не застосовуються."
+
+msgid "Fixes rejected"
+msgstr "Відхилені виправлення"
 
 msgid "Flag severity threshold"
 msgstr "Поріг серйозності для позначення"
@@ -7464,6 +7502,11 @@ msgstr "Остання зміна"
 msgid "Last page"
 msgstr "Остання сторінка"
 
+#. placeholder {0}: new Date(report.completedAt).toLocaleString()
+#. placeholder {1}: report.auditModel
+msgid "Last run finished {0} with {1}."
+msgstr "Останній запуск завершено {0} з {1}."
+
 msgid "last shared <0/>"
 msgstr "востаннє — <0/>"
 
@@ -7536,6 +7579,9 @@ msgstr "Посібник із дотримання правових вимог"
 
 msgid "Legend"
 msgstr "Умовні позначення"
+
+msgid "Legibility"
+msgstr "Розбірливість"
 
 msgid "Lenient"
 msgstr "М'яка"
@@ -7778,6 +7824,9 @@ msgstr "Завантаження тесту..."
 msgid "Loading quizzes..."
 msgstr "Завантаження тестів..."
 
+msgid "Loading Review and Fix..."
+msgstr "Завантаження «Огляд та виправлення»..."
+
 msgid "Loading reviewer checklist…"
 msgstr "Завантаження контрольного списку рецензента…"
 
@@ -7915,6 +7964,12 @@ msgstr "Створено поза ADT Studio й залишено без змін
 
 msgid "Made with AI"
 msgstr "Створено ШІ"
+
+msgid "Major"
+msgstr "Серйозна"
+
+msgid "Major problems"
+msgstr "Серйозні проблеми"
 
 msgid "Make sure you're uploading a .zip file exported from ADT Studio."
 msgstr "Переконайтеся, що ви завантажуєте файл .zip, експортований з ADT Studio."
@@ -8231,6 +8286,9 @@ msgstr "незначний"
 msgid "Minor"
 msgstr "Незначний"
 
+msgid "Minor problems"
+msgstr "Незначні проблеми"
+
 msgid "Mirror layout"
 msgstr "Скопіювати макет"
 
@@ -8492,8 +8550,14 @@ msgstr "Переходьте сторінками на етапі «Перегл
 msgid "Navigation"
 msgstr "Навігація"
 
+msgid "Need a person"
+msgstr "Потребують людини"
+
 msgid "Needed before import"
 msgstr "Потрібно перед імпортом"
+
+msgid "Needs a person"
+msgstr "Потребує людини"
 
 msgid "Needs an OpenAI API key (OpenAI Whisper aligns words with the audio). Add one in Settings → AI providers to enable it. Meanwhile, regenerated audio is highlighted per sentence; word timings already calculated are kept for unchanged audio."
 msgstr "Потрібен ключ API OpenAI (OpenAI Whisper синхронізує слова з аудіо). Додайте його в розділі «Налаштування → Постачальники ШІ», щоб увімкнути цю функцію. Тим часом аудіо, згенероване знову, підсвічується за реченнями; уже обчислені часові мітки слів зберігаються для аудіо, яке не змінилося."
@@ -8912,6 +8976,9 @@ msgstr "Перегляд недоступний"
 msgid "No preview available."
 msgstr "Перегляд недоступний."
 
+msgid "No problems"
+msgstr "Без проблем"
+
 msgid "No prompt files for this model."
 msgstr "Для цієї моделі немає файлів промптів."
 
@@ -8971,6 +9038,9 @@ msgstr "Для цієї сторінки немає секцій"
 
 msgid "No sections found"
 msgstr "Секцій не знайдено"
+
+msgid "No sections match this filter."
+msgstr "Жоден розділ не відповідає цьому фільтру."
 
 msgid "No sections on this page"
 msgstr "На цій сторінці немає секцій"
@@ -9461,6 +9531,9 @@ msgstr "У списку лише ті, хто ввів своє ім'я. Тих,
 msgid "Only reading, colouring or drawing."
 msgstr "Лише читання, розфарбовування чи малювання."
 
+msgid "Only review, do not fix"
+msgstr "Лише перевірити, не виправляти"
+
 msgid "Only suggest replacements when the correction is high confidence"
 msgstr "Пропонувати заміну, лише коли впевненість у виправленні висока"
 
@@ -9535,6 +9608,9 @@ msgstr "Відкрити перегляд зображення"
 
 msgid "Open in any EPUB 3 reader, e-reader, or accessibility tool."
 msgstr "Відкривайте в будь-якій програмі для читання EPUB 3, на пристрої для читання електронних книг або в інструменті доступності."
+
+msgid "Open in Storyboard"
+msgstr "Відкрити в розкадруванні"
 
 msgid "Open it"
 msgstr "Відкрити"
@@ -9971,6 +10047,9 @@ msgstr "Сторінка {pageNum}"
 msgid "Page {pageNumber} · Section {sectionNumber}"
 msgstr "Сторінка {pageNumber} · Секція {sectionNumber}"
 
+msgid "Page {pageNumber}, section {sectionNumber}"
+msgstr "Сторінка {pageNumber}, розділ {sectionNumber}"
+
 msgid "page {shownStr}"
 msgstr "с. {shownStr}"
 
@@ -10401,6 +10480,9 @@ msgstr "Книжки-картинки, плакати, сторінки з ав�
 
 msgid "Picture for {word}"
 msgstr "Зображення для терміна «{word}»"
+
+msgid "Pictures"
+msgstr "Зображення"
 
 msgid "Pictures across two pages"
 msgstr "Зображення на дві сторінки"
@@ -11695,6 +11777,21 @@ msgstr "Перевірити результати етапу «{label}»"
 msgid "Review activity pages"
 msgstr "Перевірити сторінки із завданнями"
 
+msgid "Review against the PDF"
+msgstr "Перевірка за PDF"
+
+msgid "Review and Fix"
+msgstr "Огляд та виправлення"
+
+msgid "Review and Fix complete"
+msgstr "«Огляд та виправлення» завершено"
+
+msgid "Review and Fix could not start"
+msgstr "Не вдалося запустити «Огляд та виправлення»"
+
+msgid "Review and Fix has not run on this book yet."
+msgstr "«Огляд та виправлення» ще не запускалася для цієї книги."
+
 msgid "Review and refine each simplified block side-by-side with the original before packaging."
 msgstr "Перед пакуванням перегляньте й доопрацюйте кожен спрощений блок, порівнюючи його з оригіналом, розміщеним поруч."
 
@@ -11735,6 +11832,9 @@ msgstr "Переглянути елементи"
 
 msgid "Review one session at a time to inspect page coverage and flagged findings."
 msgstr "Переглядайте по одному сеансу, щоб оцінити охоплення сторінок і зауваження."
+
+msgid "Review only: no fix was saved."
+msgstr "Лише перевірка: жодне виправлення не збережено."
 
 msgid "Review pages"
 msgstr "Перевірити сторінки"
@@ -11811,8 +11911,14 @@ msgstr "Контрольний список для перевірки рецен
 msgid "Reviewer validation summary"
 msgstr "Зведення перевірки рецензентом"
 
+msgid "Reviewing and Fixing..."
+msgstr "Огляд та виправлення..."
+
 msgid "Reviewing..."
 msgstr "Перевірка..."
+
+msgid "Reviews every screen against its PDF page and the Validation results, then fixes what it finds. Each fix is saved as a new version of the section, so you can go back to the previous one in Storyboard."
+msgstr "Оглядає кожен екран за його сторінкою PDF і результатами перевірки, а потім виправляє знайдене. Кожне виправлення зберігається як нова версія розділу, тож у розкадруванні можна повернутися до попередньої."
 
 msgid "Rewrites text before it is read aloud. The text on the page does not change."
 msgstr "Переписує текст перед читанням уголос. Текст на сторінці не змінюється."
@@ -11891,6 +11997,12 @@ msgstr "Спершу запустіть етап «Мова» — озвучує
 msgid "Run Quizzes"
 msgstr "Запустити «Тести»"
 
+msgid "Run Review and Fix"
+msgstr "Запустити «Огляд та виправлення»"
+
+msgid "Run Review and Fix again"
+msgstr "Запустити «Огляд та виправлення» знову"
+
 msgid "Run Sectioning"
 msgstr "Запустити «Поділ на секції»"
 
@@ -11929,6 +12041,9 @@ msgstr "Запустити «Зміст»"
 
 msgid "Run Translation"
 msgstr "Запустити переклад"
+
+msgid "Run Validation first: Review and Fix uses its results."
+msgstr "Спочатку запустіть перевірку: «Огляд та виправлення» використовує її результати."
 
 msgid "Run whole-book validation checks and configure accessibility assessment settings."
 msgstr "Запустіть перевірки всієї книги та налаштуйте параметри оцінювання доступності."
@@ -12387,8 +12502,14 @@ msgstr "Етап «Поділ на секції» починається з ви
 msgid "Sections"
 msgstr "Секції"
 
+msgid "Sections fixed"
+msgstr "Виправлені розділи"
+
 msgid "Sections of one page are split apart in the reading order."
 msgstr "Секції однієї сторінки роз'єднано в порядку читання."
+
+msgid "Sections reviewed"
+msgstr "Перевірені розділи"
 
 msgid "Securing the service"
 msgstr "Захист служби"
@@ -12401,6 +12522,9 @@ msgstr "Переглянути примітки до випуску"
 
 msgid "See the book & pick pages"
 msgstr "Переглянути книгу й вибрати сторінки"
+
+msgid "See the changes in Preview"
+msgstr "Переглянути зміни в попередньому перегляді"
 
 msgid "Seed"
 msgstr "Початкове число"
@@ -13376,6 +13500,9 @@ msgstr "Почніть вводити, щоб побачити слова з к�
 msgid "Starting from a PDF?"
 msgstr "Починаєте з PDF?"
 
+msgid "Starting..."
+msgstr "Запуск..."
+
 msgid "Starting…"
 msgstr "Запуск…"
 
@@ -13521,6 +13648,9 @@ msgstr "Структура"
 
 msgid "Structure & semantics"
 msgstr "Структура й семантика"
+
+msgid "Structure check"
+msgstr "Перевірка структури"
 
 msgid "Structure each page into a content tree of sections and nodes for downstream rendering."
 msgstr "Структуруйте кожну сторінку у вигляді дерева вмісту із секцій і вузлів для подальшої верстки."

@@ -201,6 +201,18 @@ export {
   type GenerateTocOptions,
 } from "./toc-generation.js"
 export { validateSectionHtml } from "./validate-html.js"
+export {
+  checkSectionContent,
+  snapshotContent,
+  runSectionChecks,
+  accessibilityFindingsForSection,
+  structuralFindingsForSection,
+  sortFindings,
+  buildFixInstruction,
+  summarizeReport,
+  type ContentCheckOptions,
+  type SectionCheckInput,
+} from "./review-fix/index.js"
 export { validateRetainedHeadingHierarchy } from "./validate-typography-hierarchy.js"
 export {
   generateQuiz,

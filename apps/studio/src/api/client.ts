@@ -5,6 +5,7 @@ import { msg } from "@lingui/core/macro"
 import type { OutputSkipRequest } from "@adt/types"
 import type { OutputStatus, OutputSummary, OutputStageSummaryResponse, OutputRunScope, OutputReviewRequest, OutputDisclosureOptions, OutputReplacement, StageName } from "@adt/types"
 import type { PackagingStatus, SectioningModeState } from "@adt/types"
+import type { ReviewFixReport, ReviewFixRunRequest } from "@adt/types"
 import { sectioningErrorMessage } from "@/lib/sectioning-error"
 import { isElectron } from "@/lib/utils"
 import { readEventStream } from "@/api/sse"
@@ -2435,6 +2436,18 @@ export const api = {
     request<PackagingStatus>(
       `/books/${label}/package-adt/status`
     ),
+
+  getReviewFixReport: (label: string) =>
+    request<{ report: ReviewFixReport | null; version: number | null }>(
+      `/books/${label}/review-fix`
+    ),
+
+  runReviewFix: async (label: string, apiKey: string, options: ReviewFixRunRequest = {}) =>
+    request<{ status: "submitted"; taskId: string }>(`/books/${label}/review-fix`, {
+      method: "POST",
+      headers: await buildApiHeaders(apiKey),
+      body: JSON.stringify(options),
+    }),
 
   getTemplates: () =>
     request<{ templates: string[] }>(`/templates`),

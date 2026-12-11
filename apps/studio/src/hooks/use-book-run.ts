@@ -692,6 +692,16 @@ export function useBookRunStatus(label: string): BookRunContextValue {
           ) {
             invalidateStoryboardDependents(queryClient, label)
           }
+          if (completedTask?.kind === "review-fix") {
+            // Fixes are new web-rendering versions: refresh the report, the
+            // pages, and everything Preview and Validation read from them.
+            queryClient.invalidateQueries({ queryKey: ["review-fix", label] })
+            queryClient.invalidateQueries({ queryKey: ["books", label, "pages"] })
+            queryClient.invalidateQueries({ queryKey: ["books", label, "step-status"], exact: true })
+            queryClient.invalidateQueries({ queryKey: ["package-adt-status", label] })
+            queryClient.invalidateQueries({ queryKey: ["debug", "accessibility", label] })
+            invalidateStoryboardDependents(queryClient, label)
+          }
           if (completedTask?.kind === "transcribe-timestamps") {
             queryClient.invalidateQueries({ queryKey: ["books", label, "tts-timestamps"] })
           }
@@ -722,6 +732,11 @@ export function useBookRunStatus(label: string): BookRunContextValue {
         // error. Refresh it even if task-start was missed and polling had
         // stopped because the cached pipeline previously looked complete.
         queryClient.invalidateQueries({ queryKey: ["books", label, "step-status"], exact: true })
+        if (eventTaskKind === "review-fix") {
+          // Fixes saved before the failure are already new rendering versions.
+          queryClient.invalidateQueries({ queryKey: ["books", label, "pages"] })
+          invalidateStoryboardDependents(queryClient, label)
+        }
         if (eventTaskKind === "re-render") {
           if (eventPageId) {
             queryClient.invalidateQueries({ queryKey: ["books", label, "pages", eventPageId] })
@@ -1165,6 +1180,8 @@ function taskCompleteMessage(kind: string | undefined): string {
       return i18n._(msg`Page re-rendered`)
     case "transcribe-timestamps":
       return i18n._(msg`Word highlighting ready`)
+    case "review-fix":
+      return i18n._(msg`Review and Fix complete`)
     default:
       return i18n._(msg`Task complete`)
   }

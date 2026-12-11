@@ -103,6 +103,11 @@ msgstr "(shabllon)"
 msgid "(this section)"
 msgstr "(ky seksion)"
 
+#. placeholder {0}: section.renderingVersionBefore
+#. placeholder {1}: section.renderingVersionAfter
+msgid "(version {0} → {1})"
+msgstr "(versioni {0} → {1})"
+
 msgid "(your pick)"
 msgstr "(zgjedhja juaj)"
 
@@ -1558,6 +1563,9 @@ msgstr "Vlerësimi i aksesueshmërisë"
 msgid "Accessibility assessment configuration"
 msgstr "Konfigurimi i vlerësimit të aksesueshmërisë"
 
+msgid "Accessibility check"
+msgstr "Kontroll i aksesueshmërisë"
+
 msgid "Accessibility check failed for this page"
 msgstr "Kontrolli i aksesueshmërisë dështoi për këtë faqe"
 
@@ -2594,6 +2602,9 @@ msgstr "Tregim audio (ndikimi më i madh në madhësinë e skedarit)"
 msgid "Audio Player"
 msgstr "Luajtës audio"
 
+msgid "Audit every screen against its PDF page and the validation results, then fix what is found."
+msgstr "Kontrollon çdo ekran kundrejt faqes së tij në PDF dhe rezultateve të vërtetimit, pastaj rregullon atë që gjen."
+
 msgid "Authenticated"
 msgstr "I autentikuar"
 
@@ -2833,6 +2844,12 @@ msgstr "Referenca e vendit bosh"
 
 msgid "Blocked"
 msgstr "Bllokuar"
+
+msgid "Blocker"
+msgstr "Bllokues"
+
+msgid "Blockers"
+msgstr "Bllokues"
 
 msgid "Body"
 msgstr "Trupi"
@@ -3829,6 +3846,9 @@ msgstr "Lidhni një ofrues IA për të nisur titrat."
 msgid "Connect an AI provider to run extraction."
 msgstr "Lidhni një ofrues IA për të nisur nxjerrjen."
 
+msgid "Connect an AI provider to run Review and Fix."
+msgstr "Lidhni një ofrues AI për të ekzekutuar Rishiko dhe rregullo."
+
 msgid "Connect an AI provider to run sectioning."
 msgstr "Lidhni një ofrues IA për të nisur ndarjen në seksione."
 
@@ -4660,6 +4680,9 @@ msgstr "Përshkrime që lexohen për imazhet."
 
 msgid "Deselect all"
 msgstr "Hiq zgjedhjen e të gjithave"
+
+msgid "Design"
+msgstr "Dizajni"
 
 msgid "Desktop"
 msgstr "Desktop"
@@ -5779,6 +5802,9 @@ msgstr "Filtro skedarët e promptit..."
 msgid "Filter quizzes…"
 msgstr "Filtro kuizet…"
 
+msgid "Filter sections"
+msgstr "Filtro seksionet"
+
 msgid "Filter types"
 msgstr "Filtroni llojet"
 
@@ -5842,11 +5868,20 @@ msgstr "Përshtatur me panelin · duke shfaqur {display}% të madhësisë së pl
 msgid "Fix"
 msgstr "Rregullo"
 
+msgid "Fix applied:"
+msgstr "Rregullimi i zbatuar:"
+
 msgid "Fix in Quizzes"
 msgstr "Rregullo te Kuizet"
 
 msgid "Fix in Storyboard"
 msgstr "Rregullo në Storyboard"
+
+msgid "Fix rejected"
+msgstr "Rregullimi u refuzua"
+
+msgid "Fixed"
+msgstr "U rregullua"
 
 msgid "Fixed layout"
 msgstr "Strukturë fikse"
@@ -5865,6 +5900,9 @@ msgstr "Paraqitje e fiksuar me dy kolona"
 
 msgid "Fixed-layout books use the original page images as backgrounds with positioned text extracted from the PDF. Activities detection, figure extraction, and image cropping or segmentation don't apply to this layout."
 msgstr "Librat me paraqitje të fiksuar përdorin imazhet origjinale të faqeve si sfond me tekst të pozicionuar të nxjerrë nga PDF-i. Zbulimi i aktiviteteve, nxjerrja e figurave dhe prerja ose segmentimi i imazheve nuk zbatohen për këtë paraqitje."
+
+msgid "Fixes rejected"
+msgstr "Rregullime të refuzuara"
 
 msgid "Flag severity threshold"
 msgstr "Pragu i ashpërsisë së flamurit"
@@ -7465,6 +7503,11 @@ msgstr "Redaktuar së fundmi"
 msgid "Last page"
 msgstr "Faqja e fundit"
 
+#. placeholder {0}: new Date(report.completedAt).toLocaleString()
+#. placeholder {1}: report.auditModel
+msgid "Last run finished {0} with {1}."
+msgstr "Ekzekutimi i fundit përfundoi më {0} me {1}."
+
 msgid "last shared <0/>"
 msgstr "ndarë së fundi <0/>"
 
@@ -7537,6 +7580,9 @@ msgstr "Udhëzues i pajtueshmërisë ligjore"
 
 msgid "Legend"
 msgstr "Legjenda"
+
+msgid "Legibility"
+msgstr "Lexueshmëria"
 
 msgid "Lenient"
 msgstr "I butë"
@@ -7779,6 +7825,9 @@ msgstr "Duke ngarkuar kuizin..."
 msgid "Loading quizzes..."
 msgstr "Duke ngarkuar kuizet..."
 
+msgid "Loading Review and Fix..."
+msgstr "Po ngarkohet Rishiko dhe rregullo..."
+
 msgid "Loading reviewer checklist…"
 msgstr "Duke ngarkuar listën e kontrollit të rishikuesit…"
 
@@ -7916,6 +7965,12 @@ msgstr "E bërë jashtë ADT Studio dhe e mbajtur siç është."
 
 msgid "Made with AI"
 msgstr "Bërë me IA"
+
+msgid "Major"
+msgstr "I madh"
+
+msgid "Major problems"
+msgstr "Probleme të mëdha"
 
 msgid "Make sure you're uploading a .zip file exported from ADT Studio."
 msgstr "Sigurohuni që po ngarkoni një skedar .zip të eksportuar nga ADT Studio."
@@ -8232,6 +8287,9 @@ msgstr "i vogël"
 msgid "Minor"
 msgstr "I vogël"
 
+msgid "Minor problems"
+msgstr "Probleme të vogla"
+
 msgid "Mirror layout"
 msgstr "Pasqyro strukturën"
 
@@ -8493,8 +8551,14 @@ msgstr "Navigo brenda Paraparjes për të regjistruar shënimet e rishikimit spe
 msgid "Navigation"
 msgstr "Navigimi"
 
+msgid "Need a person"
+msgstr "Kërkojnë një person"
+
 msgid "Needed before import"
 msgstr "E nevojshme para importimit"
+
+msgid "Needs a person"
+msgstr "Kërkon një person"
 
 msgid "Needs an OpenAI API key (OpenAI Whisper aligns words with the audio). Add one in Settings → AI providers to enable it. Meanwhile, regenerated audio is highlighted per sentence; word timings already calculated are kept for unchanged audio."
 msgstr "Kërkon një çelës API të OpenAI (OpenAI Whisper i përputh fjalët me audion). Shtoni një te Cilësime → Ofruesit e AI për ta aktivizuar. Ndërkohë, audioja e rigjeneruar theksohet sipas fjalisë; kohëzgjatjet e fjalëve të llogaritura tashmë ruhen për audion e pandryshuar."
@@ -8913,6 +8977,9 @@ msgstr "Nuk ka pamje paraprake"
 msgid "No preview available."
 msgstr "Nuk ka pamje paraprake."
 
+msgid "No problems"
+msgstr "Pa probleme"
+
 msgid "No prompt files for this model."
 msgstr "Nuk ka skedarë prompti për këtë model."
 
@@ -8972,6 +9039,9 @@ msgstr "Nuk ka seksione për këtë faqe"
 
 msgid "No sections found"
 msgstr "Nuk u gjetën seksione"
+
+msgid "No sections match this filter."
+msgstr "Asnjë seksion nuk përputhet me këtë filtër."
 
 msgid "No sections on this page"
 msgstr "Nuk ka seksione në këtë faqe"
@@ -9462,6 +9532,9 @@ msgstr "Listohen vetëm personat që shkruan një emër. Kush e hapi lidhjen dhe
 msgid "Only reading, colouring or drawing."
 msgstr "Vetëm lexim, ngjyrosje ose vizatim."
 
+msgid "Only review, do not fix"
+msgstr "Vetëm rishiko, mos rregullo"
+
 msgid "Only suggest replacements when the correction is high confidence"
 msgstr "Sugjero zëvendësime vetëm kur korrigjimi është me besim të lartë"
 
@@ -9536,6 +9609,9 @@ msgstr "Hapni pamjen paraprake të imazhit"
 
 msgid "Open in any EPUB 3 reader, e-reader, or accessibility tool."
 msgstr "Hapeni në çdo lexues EPUB 3, e-reader, ose mjet aksesueshmërie."
+
+msgid "Open in Storyboard"
+msgstr "Hape në Storyboard"
 
 msgid "Open it"
 msgstr "Hape atë"
@@ -9972,6 +10048,9 @@ msgstr "Faqja {pageNum}"
 msgid "Page {pageNumber} · Section {sectionNumber}"
 msgstr "Faqja {pageNumber} · Seksioni {sectionNumber}"
 
+msgid "Page {pageNumber}, section {sectionNumber}"
+msgstr "Faqja {pageNumber}, seksioni {sectionNumber}"
+
 msgid "page {shownStr}"
 msgstr "faqja {shownStr}"
 
@@ -10402,6 +10481,9 @@ msgstr "Libra me figura, postera, faqe të dizajnuara."
 
 msgid "Picture for {word}"
 msgstr "Figura për {word}"
+
+msgid "Pictures"
+msgstr "Figurat"
 
 msgid "Pictures across two pages"
 msgstr "Figura që shtrihen në dy faqe"
@@ -11696,6 +11778,21 @@ msgstr "Shqyrto rezultatet e {label}"
 msgid "Review activity pages"
 msgstr "Rishikoni faqet e aktiviteteve"
 
+msgid "Review against the PDF"
+msgstr "Rishikim kundrejt PDF-së"
+
+msgid "Review and Fix"
+msgstr "Rishiko dhe rregullo"
+
+msgid "Review and Fix complete"
+msgstr "Rishiko dhe rregullo përfundoi"
+
+msgid "Review and Fix could not start"
+msgstr "Rishiko dhe rregullo nuk mund të nisej"
+
+msgid "Review and Fix has not run on this book yet."
+msgstr "Rishiko dhe rregullo nuk është ekzekutuar ende për këtë libër."
+
 msgid "Review and refine each simplified block side-by-side with the original before packaging."
 msgstr "Rishikoni dhe rafinoni çdo bllok të thjeshtëzuar krahas origjinalit përpara paketimit."
 
@@ -11736,6 +11833,9 @@ msgstr "Shqyrto elementet"
 
 msgid "Review one session at a time to inspect page coverage and flagged findings."
 msgstr "Rishikoni një sesion në të njëjtën kohë për të inspektuar mbulimin e faqeve dhe gjetjet e shënuara."
+
+msgid "Review only: no fix was saved."
+msgstr "Vetëm rishikim: asnjë rregullim nuk u ruajt."
 
 msgid "Review pages"
 msgstr "Rishikoni faqet"
@@ -11812,8 +11912,14 @@ msgstr "Lista kontrolluese e validimit të rishikuesit"
 msgid "Reviewer validation summary"
 msgstr "Përmbledhja e validimit të rishikuesit"
 
+msgid "Reviewing and Fixing..."
+msgstr "Duke rishikuar dhe rregulluar..."
+
 msgid "Reviewing..."
 msgstr "Duke rishikuar..."
+
+msgid "Reviews every screen against its PDF page and the Validation results, then fixes what it finds. Each fix is saved as a new version of the section, so you can go back to the previous one in Storyboard."
+msgstr "Kontrollon çdo ekran kundrejt faqes së tij në PDF dhe rezultateve të Vërtetimit, pastaj rregullon atë që gjen. Çdo rregullim ruhet si version i ri i seksionit, që të mund të ktheheni te i mëparshmi në Storyboard."
 
 msgid "Rewrites text before it is read aloud. The text on the page does not change."
 msgstr "Rishkruan tekstin përpara se të lexohet me zë. Teksti në faqe nuk ndryshon."
@@ -11892,6 +11998,12 @@ msgstr "Ekzekuto Gjuhën së pari — të folurit narraton tekstin e përkthyer.
 msgid "Run Quizzes"
 msgstr "Ekzekuto Kuizet"
 
+msgid "Run Review and Fix"
+msgstr "Ekzekuto Rishiko dhe rregullo"
+
+msgid "Run Review and Fix again"
+msgstr "Ekzekuto sërish Rishiko dhe rregullo"
+
 msgid "Run Sectioning"
 msgstr "Ekzekuto Seksionimin"
 
@@ -11930,6 +12042,9 @@ msgstr "Ekzekuto TOC-in"
 
 msgid "Run Translation"
 msgstr "Ekzekuto Përkthimin"
+
+msgid "Run Validation first: Review and Fix uses its results."
+msgstr "Ekzekutoni fillimisht Vërtetimin: Rishiko dhe rregullo përdor rezultatet e tij."
 
 msgid "Run whole-book validation checks and configure accessibility assessment settings."
 msgstr "Ekzekutoni kontrollet e validimit të librit të plotë dhe konfiguroni cilësimet e vlerësimit të aksesueshmërisë."
@@ -12388,8 +12503,14 @@ msgstr "Ndarja në seksione fillon nga faqet e nxjerra të PDF-së"
 msgid "Sections"
 msgstr "Seksione"
 
+msgid "Sections fixed"
+msgstr "Seksione të rregulluara"
+
 msgid "Sections of one page are split apart in the reading order."
 msgstr "Seksionet e një faqeje janë të ndara në rendin e leximit."
+
+msgid "Sections reviewed"
+msgstr "Seksione të rishikuara"
 
 msgid "Securing the service"
 msgstr "Sigurimi i shërbimit"
@@ -12402,6 +12523,9 @@ msgstr "Shih shënimet e versionit"
 
 msgid "See the book & pick pages"
 msgstr "Shihni librin dhe zgjidhni faqet"
+
+msgid "See the changes in Preview"
+msgstr "Shihni ndryshimet te Pamja paraprake"
 
 msgid "Seed"
 msgstr "Fara"
@@ -13377,6 +13501,9 @@ msgstr "Fillo të shkruash për të parë fjalë nga libri…"
 msgid "Starting from a PDF?"
 msgstr "Po filloni nga një PDF?"
 
+msgid "Starting..."
+msgstr "Duke nisur..."
+
 msgid "Starting…"
 msgstr "Po fillon…"
 
@@ -13522,6 +13649,9 @@ msgstr "Struktura"
 
 msgid "Structure & semantics"
 msgstr "Struktura dhe semantika"
+
+msgid "Structure check"
+msgstr "Kontroll i strukturës"
 
 msgid "Structure each page into a content tree of sections and nodes for downstream rendering."
 msgstr "Strukturo çdo faqe në një pemë përmbajtjeje me seksione dhe nyje për renderimin vijues."

@@ -28,6 +28,7 @@ import {
   SignLanguageLandingPage,
   PreviewView,
   ValidationView,
+  ReviewFixView,
   PublishingLandingPage,
   ExportLandingPage,
 } from "../stages";
@@ -104,6 +105,7 @@ const VIEW_MAP: Record<string, ViewEntry> = {
   speech: { component: SpeechIndex, fullHeight: true },
   "sign-language": { component: SignLanguageLandingPage, fullHeight: true },
   validation: { component: ValidationView, fullHeight: true },
+  "review-fix": { component: ReviewFixView, fullHeight: true },
   preview: { component: PreviewView, fullHeight: true },
   publish: { component: PublishingLandingPage, fullHeight: true },
   export: { component: ExportLandingPage, fullHeight: true },

@@ -103,6 +103,11 @@ msgstr "(modèle)"
 msgid "(this section)"
 msgstr "(cette section)"
 
+#. placeholder {0}: section.renderingVersionBefore
+#. placeholder {1}: section.renderingVersionAfter
+msgid "(version {0} → {1})"
+msgstr "(version {0} → {1})"
+
 msgid "(your pick)"
 msgstr "(votre choix)"
 
@@ -1558,6 +1563,9 @@ msgstr "Évaluation de l’accessibilité"
 msgid "Accessibility assessment configuration"
 msgstr "Configuration de l'évaluation d'accessibilité"
 
+msgid "Accessibility check"
+msgstr "Contrôle d'accessibilité"
+
 msgid "Accessibility check failed for this page"
 msgstr "La vérification d'accessibilité a échoué pour cette page"
 
@@ -2594,6 +2602,9 @@ msgstr "Narration audio (impact majeur sur la taille du fichier)"
 msgid "Audio Player"
 msgstr "Lecteur audio"
 
+msgid "Audit every screen against its PDF page and the validation results, then fix what is found."
+msgstr "Vérifie chaque écran par rapport à sa page PDF et aux résultats de la validation, puis corrige ce qui est trouvé."
+
 msgid "Authenticated"
 msgstr "Authentifié"
 
@@ -2833,6 +2844,12 @@ msgstr "Référence du blanc"
 
 msgid "Blocked"
 msgstr "Bloqué"
+
+msgid "Blocker"
+msgstr "Bloquant"
+
+msgid "Blockers"
+msgstr "Bloquants"
 
 msgid "Body"
 msgstr "Corps"
@@ -3829,6 +3846,9 @@ msgstr "Connectez un fournisseur d'IA pour lancer les légendes."
 msgid "Connect an AI provider to run extraction."
 msgstr "Connectez un fournisseur d'IA pour lancer l'extraction."
 
+msgid "Connect an AI provider to run Review and Fix."
+msgstr "Connectez un fournisseur d'IA pour lancer Réviser et corriger."
+
 msgid "Connect an AI provider to run sectioning."
 msgstr "Connectez un fournisseur d'IA pour lancer le découpage en sections."
 
@@ -4660,6 +4680,9 @@ msgstr "Descriptions lues pour les images."
 
 msgid "Deselect all"
 msgstr "Tout désélectionner"
+
+msgid "Design"
+msgstr "Conception"
 
 msgid "Desktop"
 msgstr "Bureau"
@@ -5779,6 +5802,9 @@ msgstr "Filtrer les fichiers de prompt..."
 msgid "Filter quizzes…"
 msgstr "Filtrer les quiz…"
 
+msgid "Filter sections"
+msgstr "Filtrer les sections"
+
 msgid "Filter types"
 msgstr "Filtrer les types"
 
@@ -5842,11 +5868,20 @@ msgstr "Ajusté au panneau · affichage à {display} % de la taille réelle"
 msgid "Fix"
 msgstr "Corriger"
 
+msgid "Fix applied:"
+msgstr "Correction appliquée :"
+
 msgid "Fix in Quizzes"
 msgstr "Corriger dans Quiz"
 
 msgid "Fix in Storyboard"
 msgstr "Corriger dans le Storyboard"
+
+msgid "Fix rejected"
+msgstr "Correction refusée"
+
+msgid "Fixed"
+msgstr "Corrigée"
 
 msgid "Fixed layout"
 msgstr "Mise en page fixe"
@@ -5865,6 +5900,9 @@ msgstr "Mise en page fixe à deux colonnes"
 
 msgid "Fixed-layout books use the original page images as backgrounds with positioned text extracted from the PDF. Activities detection, figure extraction, and image cropping or segmentation don't apply to this layout."
 msgstr "Les livres à mise en page fixe utilisent les images de page d'origine comme arrière-plans avec le texte positionné extrait du PDF. La détection d'activités, l'extraction de figures et le rognage ou la segmentation d'images ne s'appliquent pas à cette mise en page."
+
+msgid "Fixes rejected"
+msgstr "Corrections refusées"
 
 msgid "Flag severity threshold"
 msgstr "Seuil de gravité du signalement"
@@ -7465,6 +7503,11 @@ msgstr "Dernière modification"
 msgid "Last page"
 msgstr "Dernière page"
 
+#. placeholder {0}: new Date(report.completedAt).toLocaleString()
+#. placeholder {1}: report.auditModel
+msgid "Last run finished {0} with {1}."
+msgstr "La dernière exécution s'est terminée le {0} avec {1}."
+
 msgid "last shared <0/>"
 msgstr "dernier partage <0/>"
 
@@ -7537,6 +7580,9 @@ msgstr "Legal Compliance Guide"
 
 msgid "Legend"
 msgstr "Légende"
+
+msgid "Legibility"
+msgstr "Lisibilité"
 
 msgid "Lenient"
 msgstr "Souple"
@@ -7779,6 +7825,9 @@ msgstr "Chargement du quiz..."
 msgid "Loading quizzes..."
 msgstr "Chargement des quiz..."
 
+msgid "Loading Review and Fix..."
+msgstr "Chargement de Réviser et corriger..."
+
 msgid "Loading reviewer checklist…"
 msgstr "Chargement de la liste de contrôle du réviseur…"
 
@@ -7916,6 +7965,12 @@ msgstr "Créée en dehors d’ADT Studio et conservée telle quelle."
 
 msgid "Made with AI"
 msgstr "Réalisé avec l’IA"
+
+msgid "Major"
+msgstr "Majeur"
+
+msgid "Major problems"
+msgstr "Problèmes majeurs"
 
 msgid "Make sure you're uploading a .zip file exported from ADT Studio."
 msgstr "Assurez-vous de télécharger un fichier .zip exporté depuis ADT Studio."
@@ -8232,6 +8287,9 @@ msgstr "mineur"
 msgid "Minor"
 msgstr "Mineur"
 
+msgid "Minor problems"
+msgstr "Problèmes mineurs"
+
 msgid "Mirror layout"
 msgstr "Copier la mise en page"
 
@@ -8493,8 +8551,14 @@ msgstr "Naviguez dans l'aperçu pour capturer des notes de révision spécifique
 msgid "Navigation"
 msgstr "Navigation"
 
+msgid "Need a person"
+msgstr "Nécessitent une personne"
+
 msgid "Needed before import"
 msgstr "Nécessaire avant l’import"
+
+msgid "Needs a person"
+msgstr "Nécessite une personne"
 
 msgid "Needs an OpenAI API key (OpenAI Whisper aligns words with the audio). Add one in Settings → AI providers to enable it. Meanwhile, regenerated audio is highlighted per sentence; word timings already calculated are kept for unchanged audio."
 msgstr "Nécessite une clé API OpenAI (OpenAI Whisper aligne les mots sur l'audio). Ajoutez-en une dans Paramètres → Fournisseurs IA pour l'activer. En attendant, l'audio régénéré est surligné par phrase ; les minutages par mot déjà calculés sont conservés pour l'audio inchangé."
@@ -8913,6 +8977,9 @@ msgstr "Aucun aperçu disponible"
 msgid "No preview available."
 msgstr "Aucun aperçu disponible."
 
+msgid "No problems"
+msgstr "Aucun problème"
+
 msgid "No prompt files for this model."
 msgstr "Aucun fichier de prompt pour ce modèle."
 
@@ -8972,6 +9039,9 @@ msgstr "Aucune section pour cette page"
 
 msgid "No sections found"
 msgstr "Aucune section trouvée"
+
+msgid "No sections match this filter."
+msgstr "Aucune section ne correspond à ce filtre."
 
 msgid "No sections on this page"
 msgstr "Aucune section sur cette page"
@@ -9462,6 +9532,9 @@ msgstr "Seules les personnes ayant saisi un nom sont listées. Quelqu’un qui a
 msgid "Only reading, colouring or drawing."
 msgstr "Seulement de la lecture, du coloriage ou du dessin."
 
+msgid "Only review, do not fix"
+msgstr "Réviser seulement, sans corriger"
+
 msgid "Only suggest replacements when the correction is high confidence"
 msgstr "Suggérer des remplacements uniquement lorsque la correction est très fiable"
 
@@ -9536,6 +9609,9 @@ msgstr "Ouvrir l'aperçu de l'image"
 
 msgid "Open in any EPUB 3 reader, e-reader, or accessibility tool."
 msgstr "Ouvrez-le dans n'importe quelle liseuse EPUB 3 ou outil d'accessibilité."
+
+msgid "Open in Storyboard"
+msgstr "Ouvrir dans le Scénarimage"
 
 msgid "Open it"
 msgstr "Ouvrez-le"
@@ -9972,6 +10048,9 @@ msgstr "Page {pageNum}"
 msgid "Page {pageNumber} · Section {sectionNumber}"
 msgstr "Page {pageNumber} · Section {sectionNumber}"
 
+msgid "Page {pageNumber}, section {sectionNumber}"
+msgstr "Page {pageNumber}, section {sectionNumber}"
+
 msgid "page {shownStr}"
 msgstr "page {shownStr}"
 
@@ -10402,6 +10481,9 @@ msgstr "Albums illustrés, affiches, pages mises en forme."
 
 msgid "Picture for {word}"
 msgstr "Image pour {word}"
+
+msgid "Pictures"
+msgstr "Images"
 
 msgid "Pictures across two pages"
 msgstr "Images sur une double page"
@@ -11696,6 +11778,21 @@ msgstr "Vérifier les résultats de {label}"
 msgid "Review activity pages"
 msgstr "Vérifier les pages d’activité"
 
+msgid "Review against the PDF"
+msgstr "Révision par rapport au PDF"
+
+msgid "Review and Fix"
+msgstr "Réviser et corriger"
+
+msgid "Review and Fix complete"
+msgstr "Réviser et corriger terminé"
+
+msgid "Review and Fix could not start"
+msgstr "Réviser et corriger n'a pas pu démarrer"
+
+msgid "Review and Fix has not run on this book yet."
+msgstr "Réviser et corriger n'a pas encore été lancé sur ce livre."
+
 msgid "Review and refine each simplified block side-by-side with the original before packaging."
 msgstr "Examinez et peaufinez chaque bloc simplifié côte à côte avec l'original avant l'emballage."
 
@@ -11736,6 +11833,9 @@ msgstr "Vérifier les éléments"
 
 msgid "Review one session at a time to inspect page coverage and flagged findings."
 msgstr "Révisez une session à la fois pour inspecter la couverture des pages et les résultats signalés."
+
+msgid "Review only: no fix was saved."
+msgstr "Révision seule : aucune correction n'a été enregistrée."
 
 msgid "Review pages"
 msgstr "Vérifier les pages"
@@ -11812,8 +11912,14 @@ msgstr "Liste de contrôle de validation du réviseur"
 msgid "Reviewer validation summary"
 msgstr "Résumé de validation du réviseur"
 
+msgid "Reviewing and Fixing..."
+msgstr "Révision et correction..."
+
 msgid "Reviewing..."
 msgstr "Révision..."
+
+msgid "Reviews every screen against its PDF page and the Validation results, then fixes what it finds. Each fix is saved as a new version of the section, so you can go back to the previous one in Storyboard."
+msgstr "Vérifie chaque écran par rapport à sa page PDF et aux résultats de la Validation, puis corrige ce qu'il trouve. Chaque correction est enregistrée comme une nouvelle version de la section : vous pouvez revenir à la précédente dans le Scénarimage."
 
 msgid "Rewrites text before it is read aloud. The text on the page does not change."
 msgstr "Réécrit le texte avant sa lecture à voix haute. Le texte de la page ne change pas."
@@ -11892,6 +11998,12 @@ msgstr "Exécutez d'abord la langue — la parole narre le texte traduit."
 msgid "Run Quizzes"
 msgstr "Exécuter les quiz"
 
+msgid "Run Review and Fix"
+msgstr "Lancer Réviser et corriger"
+
+msgid "Run Review and Fix again"
+msgstr "Relancer Réviser et corriger"
+
 msgid "Run Sectioning"
 msgstr "Exécuter le découpage"
 
@@ -11930,6 +12042,9 @@ msgstr "Exécuter la table des matières"
 
 msgid "Run Translation"
 msgstr "Exécuter la traduction"
+
+msgid "Run Validation first: Review and Fix uses its results."
+msgstr "Lancez d'abord la Validation : Réviser et corriger utilise ses résultats."
 
 msgid "Run whole-book validation checks and configure accessibility assessment settings."
 msgstr "Exécutez les vérifications de validation du livre entier et configurez les paramètres d'évaluation d'accessibilité."
@@ -12388,8 +12503,14 @@ msgstr "Le découpage en sections part des pages PDF extraites"
 msgid "Sections"
 msgstr "Sections"
 
+msgid "Sections fixed"
+msgstr "Sections corrigées"
+
 msgid "Sections of one page are split apart in the reading order."
 msgstr "Les sections d’une même page sont séparées dans l’ordre de lecture."
+
+msgid "Sections reviewed"
+msgstr "Sections révisées"
 
 msgid "Securing the service"
 msgstr "Sécurisation du service"
@@ -12402,6 +12523,9 @@ msgstr "Voir les notes de version"
 
 msgid "See the book & pick pages"
 msgstr "Voir le livre et choisir les pages"
+
+msgid "See the changes in Preview"
+msgstr "Voir les modifications dans l'Aperçu"
 
 msgid "Seed"
 msgstr "Graine"
@@ -13377,6 +13501,9 @@ msgstr "Commencez à taper pour voir les mots du livre…"
 msgid "Starting from a PDF?"
 msgstr "Vous partez d'un PDF ?"
 
+msgid "Starting..."
+msgstr "Démarrage..."
+
 msgid "Starting…"
 msgstr "Démarrage…"
 
@@ -13522,6 +13649,9 @@ msgstr "Structure"
 
 msgid "Structure & semantics"
 msgstr "Structure et sémantique"
+
+msgid "Structure check"
+msgstr "Contrôle de structure"
 
 msgid "Structure each page into a content tree of sections and nodes for downstream rendering."
 msgstr "Structurez chaque page en un arbre de contenu composé de sections et de nœuds pour le rendu ultérieur."

@@ -20,6 +20,7 @@ import { Button } from "@/components/ui/button"
 import { toast } from "@/components/ui/sonner"
 import { useBookRun } from "@/hooks/use-book-run"
 import { useAccessibilityAssessment } from "@/hooks/use-debug"
+import { useReviewFixReport } from "@/hooks/use-review-fix"
 import { useBookTasks } from "@/hooks/use-book-tasks"
 import { useOutputSummary } from "@/hooks/use-outputs"
 import { StageOutputStatus } from "./StageOutputStatus"
@@ -69,6 +70,7 @@ const TASK_KIND_LABELS: Record<string, MessageDescriptor> = {
   "book-summary": msg`Book Summary`,
   "book-outline": msg`Book Outline`,
   "font-assignment": msg`Font Analysis`,
+  "review-fix": msg`Review and Fix`,
 }
 
 
@@ -92,6 +94,7 @@ export function StageSidebar({
   const search = useSearch({ strict: false }) as { tab?: string }
   const { stageState, cancelRun, isCancelling, sourceUpdateStages = [], storyboardCoverage } = useBookRun()
   const { data: accessibilityAssessment } = useAccessibilityAssessment(bookLabel)
+  const { data: reviewFixReport } = useReviewFixReport(bookLabel)
   const { data: signLanguageData } = useSignLanguageVideos(bookLabel)
   const { data: packageStatus } = usePackageAdtStatus(bookLabel)
   const { data: book } = useBook(bookLabel)
@@ -170,6 +173,7 @@ export function StageSidebar({
   const completionOverrides: Record<string, boolean> = {
     "sign-language": signLanguageCompleted,
     validation: validationCompleted,
+    "review-fix": Boolean(reviewFixReport?.report),
     preview: previewCompleted,
     export: exportCompleted,
     publish: shared,

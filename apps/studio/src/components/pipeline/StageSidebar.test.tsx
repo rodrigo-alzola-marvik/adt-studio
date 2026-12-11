@@ -151,6 +151,10 @@ vi.mock("@/hooks/use-debug", () => ({
   }),
 }))
 
+vi.mock("@/hooks/use-review-fix", () => ({
+  useReviewFixReport: () => ({ data: { report: null, version: null } }),
+}))
+
 vi.mock("@/hooks/use-book-tasks", () => ({
   useBookTasks: () => ({ runningTasks: [], runningCount: 0, tasks: [] }),
 }))

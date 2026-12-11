@@ -666,7 +666,7 @@ function assertNoActivePipelineRun(storage: Storage): void {
  * Save storyboard (web-rendering) node data and clear stale downstream data.
  * Use for all user-initiated storyboard saves (NOT pipeline stage runs).
  */
-function saveStoryboardNode(
+export function saveStoryboardNode(
   storage: Storage,
   node: "page-sectioning" | "web-rendering",
   itemId: string,
@@ -887,7 +887,7 @@ function cloneNodesWithFreshContainerIds(
 
 /** Resolve the complete pre-edit snapshot before any leaf moves or removals.
  * Indices address the current source order; they never establish ownership. */
-function loadEditableRendering(storage: Storage, pageId: string, sectioning: PageSectioningOutput): WebRenderingOutput | null {
+export function loadEditableRendering(storage: Storage, pageId: string, sectioning: PageSectioningOutput): WebRenderingOutput | null {
   const row = storage.getLatestNodeData("web-rendering", pageId)
   if (row?.data == null) return null
   const parsed = WebRenderingOutput.safeParse(row.data)

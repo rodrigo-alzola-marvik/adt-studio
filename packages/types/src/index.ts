@@ -521,6 +521,22 @@ export {
 } from "./accessibility.js"
 
 export {
+  REVIEW_FIX_REPORT_NODE,
+  REVIEW_FIX_REPORT_ITEM,
+  ReviewFixSeverity,
+  ReviewFixFindingSource,
+  ReviewFixCategory,
+  ReviewFixFinding,
+  ReviewFixSectionStatus,
+  ReviewFixSectionResult,
+  ReviewFixSummary,
+  ReviewFixReport,
+  ReviewFixRunRequest,
+  reviewFixAuditLLMSchema,
+  type ReviewFixAuditLLMResponse,
+} from "./review-fix.js"
+
+export {
   ReviewerValidationConfig,
   type ReviewerValidationCatalog,
 } from "./reviewer-validation-config.js"

@@ -43,6 +43,7 @@ describe("stage-config", () => {
       "translate",
       "speech",
       "validation",
+      "review-fix",
       "preview",
       "publish",
       "export",
